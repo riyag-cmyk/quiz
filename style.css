@@ -1,0 +1,167 @@
+
+/* ------------------------------
+   BASE LAYOUT
+------------------------------ */
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* ------------------------------
+   MAIN CARD
+------------------------------ */
+
+.container {
+    background: white;
+    width: 360px;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    animation: pop 0.4s ease;
+}
+
+/* ------------------------------
+   AI HEADER STYLE
+------------------------------ */
+
+.ai-header {
+    font-size: 13px;
+    font-weight: bold;
+    color: #ff4d6d;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+/* ------------------------------
+   TEXT STYLES
+------------------------------ */
+
+h1, h2, h3 {
+    margin: 10px 0;
+    color: #333;
+}
+
+.question-text {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.hint {
+    font-size: 12px;
+    opacity: 0.6;
+    margin-top: 5px;
+}
+
+.small-text {
+    font-size: 11px;
+    opacity: 0.5;
+}
+
+/* ------------------------------
+   INPUTS
+------------------------------ */
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    outline: none;
+}
+
+/* ------------------------------
+   BUTTONS
+------------------------------ */
+
+button {
+    margin-top: 12px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    background: #ff4d6d;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+    font-size: 14px;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: #ff2e57;
+}
+
+/* button group */
+.btn-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+/* ------------------------------
+   AI SCAN ANIMATION
+------------------------------ */
+
+.scan-animation {
+    font-size: 28px;
+    margin: 10px 0;
+    animation: float 1.5s infinite ease-in-out;
+}
+
+/* ------------------------------
+   RESULT SUMMARY BOX
+------------------------------ */
+
+.summary {
+    margin-top: 15px;
+    font-size: 12px;
+    text-align: left;
+    background: #f7f7f7;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* ------------------------------
+   ANIMATIONS
+------------------------------ */
+
+@keyframes pop {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-6px); }
+    100% { transform: translateY(0px); }
+}
+
+/* ------------------------------
+   FADE IN EFFECT
+------------------------------ */
+
+.fade-in {
+    animation: pop 0.4s ease;
+}
+
+/* ------------------------------
+   OPTIONAL SCROLL CLEAN
+------------------------------ */
+
+html, body {
+    overflow: hidden;
+}
